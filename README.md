@@ -30,11 +30,11 @@ J’aime l’informatique depuis toujours : systèmes Windows, Python, Flutter/D
 
 ## 🚀 Projets
 
-### 🧹 The Golden Clean — v5.2.0
-Utilitaire Windows de nettoyage, monitoring et optimisation. Release stable : [TheGoldenClean-Setup-5.4.0.exe](https://github.com/yousseftuto14/the-golden-clean/releases/download/v5.2.0/TheGoldenClean-Setup-5.4.0.exe) (66,3). [Dépôt](https://github.com/yousseftuto14/the-golden-clean)
+### 🧹 The Golden Clean — v5.4.0
+Utilitaire Windows de nettoyage, monitoring et optimisation. Release stable : [TheGoldenClean-Setup-5.4.0.exe](https://github.com/yousseftuto14/the-golden-clean/releases/download/v5.4.0/TheGoldenClean-Setup-5.4.0.exe) (66,3 Mo). [Dépôt](https://github.com/yousseftuto14/the-golden-clean)
 
-### 📱 The Golden Clean — v3.11.0
-Application Android native (Flutter/Dart), interface mobile fluide et assets locaux. APK stable : [TheGoldenClean-Android-3.13.0.apk](https://github.com/yousseftuto14/the-golden-clean-android/releases/download/v3.11.0/TheGoldenClean-Android-3.13.0.apk) (54,6). [Dépôt](https://github.com/yousseftuto14/the-golden-clean-android)
+### 📱 The Golden Clean — v3.13.0
+Application Android native (Flutter/Dart), interface mobile fluide et assets locaux. APK stable : [TheGoldenClean-Android-3.13.0.apk](https://github.com/yousseftuto14/the-golden-clean-android/releases/download/v3.13.0/TheGoldenClean-Android-3.13.0.apk) (54,6 Mo). [Dépôt](https://github.com/yousseftuto14/the-golden-clean-android)
 
 ### 🐉 The Golden Beast — v2.2.23 (build 108)
 Application Clash Royale / Royal API avec decks intelligents, assets embarqués et synchronisation temps réel. [Application en direct](https://the-black-beast.onrender.com/mobile/) · [APK](https://github.com/yousseftuto14/the-black-beast/releases/download/v2.2.23-b108/TheGoldenBeast-v2.2.23-b108.apk) (37,0 Mo) · [Dépôt](https://github.com/yousseftuto14/the-black-beast)
@@ -44,8 +44,8 @@ Portfolio et portail de téléchargements en 14 pages : [yousseftuto14.github.io
 
 ## ⬇️ Téléchargements & communauté
 
-- [The Golden Clean 5.4.0 (.exe)](https://github.com/yousseftuto14/the-golden-clean/releases/download/v5.2.0/TheGoldenClean-Setup-5.4.0.exe)
-- [The Golden Clean 3.13.0 (.apk)](https://github.com/yousseftuto14/the-golden-clean-android/releases/download/v3.11.0/TheGoldenClean-Android-3.13.0.apk)
+- [The Golden Clean 5.4.0 (.exe)](https://github.com/yousseftuto14/the-golden-clean/releases/download/v5.4.0/TheGoldenClean-Setup-5.4.0.exe)
+- [The Golden Clean 3.13.0 (.apk)](https://github.com/yousseftuto14/the-golden-clean-android/releases/download/v3.13.0/TheGoldenClean-Android-3.13.0.apk)
 - [The Golden Beast 2.2.23 (.apk)](https://github.com/yousseftuto14/the-black-beast/releases/download/v2.2.23-b108/TheGoldenBeast-v2.2.23-b108.apk)
 - Rejoindre la communauté : [Discord](https://discord.gg/q7K6wq5s4) · [WhatsApp](https://wa.me/96171291856)
 
