@@ -1,5 +1,11 @@
 # 👋 Youssef Tuto14
 
+![Version PC](https://img.shields.io/badge/PC-v5.5.0-88afff?style=for-the-badge)
+![Version Android](https://img.shields.io/badge/Android-v3.14.0-54f0c4?style=for-the-badge)
+![The Golden Beast](https://img.shields.io/badge/Golden%20Beast-v2.2.23-ffc27d?style=for-the-badge)
+![Licence](https://img.shields.io/badge/license-MIT-54f0c4?style=for-the-badge)
+![Localisation](https://img.shields.io/badge/location-Nabati%2C%20Lebanon-88afff?style=for-the-badge)
+
 Développeur passionné d’informatique, basé à **Nabati, Lebanon**. Je conçois des utilitaires Windows, des applications Android et des outils web open source, avec un objectif simple : créer des logiciels réellement utiles, propres et agréables à utiliser.
 
 🌐 **Site / portfolio** : [yousseftuto14.github.io](https://yousseftuto14.github.io)
@@ -30,23 +36,24 @@ J’aime l’informatique depuis toujours : systèmes Windows, Python, Flutter/D
 
 ## 🚀 Projets
 
-### 🧹 The Golden Clean — v5.5.0
-Utilitaire Windows de nettoyage, monitoring et optimisation. Release stable : [TheGoldenClean-Setup-5.5.0.exe](https://github.com/yousseftuto14/the-golden-clean/releases/download/v5.5.0/TheGoldenClean-Setup-5.5.0.exe) (66,4 Mo). [Dépôt](https://github.com/yousseftuto14/the-golden-clean)
+### 🧹 Nettoyeur PC Réel — v5.5.0
+Utilitaire Windows de nettoyage, monitoring et optimisation, avec 33 modules sûrs, widgets bureau et mise à jour automatique. Release stable : [TheGoldenClean-Setup-5.5.0.exe](https://github.com/yousseftuto14/nettoyeur-pc-reel/releases/download/v5.5.0/TheGoldenClean-Setup-5.5.0.exe) (63,3 Mo). [Dépôt](https://github.com/yousseftuto14/nettoyeur-pc-reel)
 
 ### 📱 The Golden Clean — v3.14.0
-Application Android native (Flutter/Dart), interface mobile fluide et assets locaux. APK stable : [TheGoldenClean-Android-3.14.0.apk](https://github.com/yousseftuto14/the-golden-clean-android/releases/download/v3.14.0/TheGoldenClean-Android-3.14.0.apk) (55,1 Mo). [Dépôt](https://github.com/yousseftuto14/the-golden-clean-android)
+Application Android native (Flutter/Dart), design or/clair premium, thème sombre doré et nettoyage réel sans root. APK stable : [TheGoldenClean-Android-3.14.0.apk](https://github.com/yousseftuto14/the-golden-clean-android/releases/download/v3.14.0/TheGoldenClean-Android-3.14.0.apk) (52,5 Mo). [Dépôt](https://github.com/yousseftuto14/the-golden-clean-android)
 
 ### 🐉 The Golden Beast — v2.2.23 (build 108)
-Application Clash Royale / Royal API avec decks intelligents, assets embarqués et synchronisation temps réel. [Application en direct](https://the-black-beast.onrender.com/mobile/) · [APK](https://github.com/yousseftuto14/the-black-beast/releases/download/v2.2.23-b108/TheGoldenBeast-v2.2.23-b108.apk) (37,0 Mo) · [Dépôt](https://github.com/yousseftuto14/the-black-beast)
+Application Clash Royale / Royal API avec decks intelligents, assets embarqués et synchronisation temps réel. Une release v2.2.24 (build 109) existe sans asset téléchargeable. [Application en direct](https://the-black-beast.onrender.com/mobile/) · [APK](https://github.com/yousseftuto14/the-black-beast/releases/download/v2.2.23-b108/TheGoldenBeast-v2.2.23-b108.apk) (37,0 Mo) · [Dépôt](https://github.com/yousseftuto14/the-black-beast)
 
 ### 🌐 Site personnel
-Portfolio et portail de téléchargements en 14 pages : [yousseftuto14.github.io](https://yousseftuto14.github.io).
+Portfolio et portail de téléchargements en **16 pages** : [yousseftuto14.github.io](https://yousseftuto14.github.io). Historique complet et feuille de route : [dépôt changelog](https://github.com/yousseftuto14/changelog).
 
 ## ⬇️ Téléchargements & communauté
 
-- [The Golden Clean 5.5.0 (.exe)](https://github.com/yousseftuto14/the-golden-clean/releases/download/v5.5.0/TheGoldenClean-Setup-5.5.0.exe)
+- [Nettoyeur PC Réel 5.5.0 (.exe)](https://github.com/yousseftuto14/nettoyeur-pc-reel/releases/download/v5.5.0/TheGoldenClean-Setup-5.5.0.exe)
 - [The Golden Clean 3.14.0 (.apk)](https://github.com/yousseftuto14/the-golden-clean-android/releases/download/v3.14.0/TheGoldenClean-Android-3.14.0.apk)
 - [The Golden Beast 2.2.23 (.apk)](https://github.com/yousseftuto14/the-black-beast/releases/download/v2.2.23-b108/TheGoldenBeast-v2.2.23-b108.apk)
+- [Historique des versions / Roadmap](https://github.com/yousseftuto14/changelog)
 - Rejoindre la communauté : [Discord](https://discord.gg/q7K6wq5s4) · [WhatsApp](https://wa.me/96171291856)
 
 ## 📚 Bibliographie & ressources recommandées
