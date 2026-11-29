@@ -1,72 +1,57 @@
 # 👋 Youssef Tuto14
 
-![Version PC](https://img.shields.io/badge/PC-v5.9.0-88afff?style=for-the-badge)
-![Version Android](https://img.shields.io/badge/Android-v3.18.0-54f0c4?style=for-the-badge)
-![The Golden Beast](https://img.shields.io/badge/Golden%20Beast-v2.2.23-ffc27d?style=for-the-badge)
-![Licence](https://img.shields.io/badge/license-MIT-54f0c4?style=for-the-badge)
-![Localisation](https://img.shields.io/badge/location-Nabati%2C%20Lebanon-88afff?style=for-the-badge)
+**Développeur et créateur d'applications** — passionné d'informatique, j'imagine, je code et je partage des outils qui rendent l'ordinateur plus simple et plus agréable à utiliser.
 
-Développeur passionné d’informatique, basé à **Nabati, Lebanon**. Je conçois des utilitaires Windows, des applications Android et des outils web open source, avec un objectif simple : créer des logiciels réellement utiles, propres et agréables à utiliser.
+> 💡 *« Construire des outils utiles, apprendre en public et grandir avec la communauté. »*
 
-🌐 **Site / portfolio** : [yousseftuto14.github.io](https://yousseftuto14.github.io)
-📫 **Email** : [yousseftuto14@gmail.com](mailto:yousseftuto14@gmail.com)
-💬 [Discord](https://discord.gg/q7K6wq5s4) · [WhatsApp](https://wa.me/96171291856) · [YouTube](https://www.youtube.com/@yousseftuto14) · [TikTok](https://www.tiktok.com/@yousseftuto14)
+🌐 **Site personnel :** [yousseftuto14.github.io](https://yousseftuto14.github.io/) · [À propos / CV](https://yousseftuto14.github.io/cv.html) · [Téléchargements](https://yousseftuto14.github.io/downloads.html)
 
----
+### ⬇️ Applications officielles
+
+| Application | Version stable | Téléchargement direct | Page |
+| --- | --- | --- | --- |
+| 🖥️ **Nettoyeur PC Réel** | 5.9.0 | [`.exe`](https://github.com/yousseftuto14/nettoyeur-pc-reel/releases/download/v5.9.0/TheGoldenClean-Setup-5.9.0.exe) | [Logiciels PC](https://yousseftuto14.github.io/logiciels-pc.html) |
+| 📱 **The Golden Clean** | 3.18.0 | [`.apk`](https://github.com/yousseftuto14/the-golden-clean-android/releases/download/v3.18.0/TheGoldenClean-Android-3.18.0.apk) | [Applications Android](https://yousseftuto14.github.io/applications-android.html) |
+| 🐉 **The Golden Beast** | 2.3.2 (build 113) | [`.apk`](https://github.com/yousseftuto14/the-black-beast/releases/download/v2.3.2-b113/TheGoldenBeast-v2.3.2-b113.apk) | [Fiche](https://yousseftuto14.github.io/the-golden-beast.html) · [Versions](https://yousseftuto14.github.io/golden-beast-downloads.html) |
+
+> **The Golden Beast** est une application Android **native et autonome** : aucun serveur externe, aucun message de maintenance. Les mises à jour sont vérifiées via GitHub Releases avec contrôle SHA-256. L'identité visuelle et l'interface sont conservées.
+
+💬 [Discord](https://discord.gg/q7K6wq5s4) · 🟢 [WhatsApp](https://wa.me/96171291856) · 📄 [CV détaillé](https://yousseftuto14.github.io/cv.html) · ❓ [FAQ](https://yousseftuto14.github.io/faq.html)
 
 ## 🧭 À propos
 
-J’aime l’informatique depuis toujours : systèmes Windows, Python, Flutter/Dart, interfaces mobiles et applications web. Je publie mes projets ici pour les partager, les documenter et progresser dans l’open source. Mon travail préféré : prendre un problème concret et le transformer en un outil simple, rapide et bien présenté.
+- 🧠 Passionné d'informatique : j'aime comprendre comment les choses fonctionnent, puis les améliorer.
+- 🛠️ Je conçois des outils utiles et durables : nettoyage Windows, nettoyage Android et application Clash Royale.
+- 🤝 J'aime le code ouvert, la documentation claire et les projets qui durent.
+- 🎨 J'attache autant d'importance à la fluidité de l'interface qu'à la qualité du code.
 
 ## 🎯 Ambitions
 
-- Construire des utilitaires système fiables et transparents.
-- Proposer des applications mobiles fluides et soignées.
-- Documenter chaque projet pour qu’un autre développeur puisse le reprendre.
-- Faire grandir une communauté autour de mes outils via Discord et WhatsApp.
+- Devenir un développeur reconnu pour la **qualité** et la **fluidité** de ses applications.
+- Consolider mes compétences en **Flutter/Dart**, **Python**, **Android** et bonnes pratiques (tests, CI/CD).
+- Construire une présence open source solide : projets maintenus, README clairs et communauté qui grandit.
 
 ## 🛠️ Stack & outils
 
 | Domaine | Technologies |
-|---|---|
-| PC / Windows | Python, scripts système, monitoring, exe PyInstaller |
-| Mobile | Flutter, Dart, Android natif, APK |
-| Web | HTML, CSS, JavaScript, Flask, GitHub Pages |
-| Outils | Git, GitHub Actions, Visual Studio Code |
+| --- | --- |
+| Mobile | Flutter, Dart, Android WebView native |
+| Desktop / scripts | Python |
+| Plateforme | Git, GitHub, GitHub Pages, Windows |
+| Centre d'intérêt | UI, performance, automatisation, système |
 
 ## 🚀 Projets
 
-### 🧹 Nettoyeur PC Réel — v5.9.0
-Utilitaire Windows de nettoyage, monitoring et optimisation, avec 33 modules sûrs, widgets bureau et mise à jour automatique. Release stable : [TheGoldenClean-Setup-5.9.0.exe](https://github.com/yousseftuto14/the-golden-clean/releases/download/v5.9.0/TheGoldenClean-Setup-5.9.0.exe) (66,6 Mo). [Dépôt](https://github.com/yousseftuto14/the-golden-clean)
+- **[Nettoyeur PC Réel](https://github.com/yousseftuto14/nettoyeur-pc-reel)** — nettoyeur Windows sécurisé (ex-Youssef Tuto14), 33 modules, releases signées GPG.
+- **[The Golden Clean](https://github.com/yousseftuto14/the-golden-clean-android)** — nettoyeur Android Flutter/Dart, stable, empreinte GPG `DE5E0B8823480D26ED4573B877432C7527C78345`.
+- **[The Golden Beast](https://github.com/yousseftuto14/the-black-beast)** — application Clash Royale locale, decks intelligents et cartes embarquées. Version stable 2.3.2/113, distribuée en APK natif via GitHub Releases.
 
-### 📱 The Golden Clean — v3.18.0
-Application Android native (Flutter/Dart), design or/clair premium, thème sombre doré et nettoyage réel sans root. APK stable : [TheGoldenClean-Android-3.18.0.apk](https://github.com/yousseftuto14/the-golden-clean-android/releases/download/v3.18.0/TheGoldenClean-Android-3.18.0.apk) (56,1 Mo). [Dépôt](https://github.com/yousseftuto14/the-golden-clean-android)
+## 📚 Ressources
 
-### 🐉 The Golden Beast — v2.2.23 (build 108)
-Application Clash Royale / Royal API avec decks intelligents, assets embarqués et synchronisation temps réel. Une release v2.2.24 (build 109) existe sans asset téléchargeable. [Application en direct](https://the-black-beast.onrender.com/mobile/) · [APK](https://github.com/yousseftuto14/the-black-beast/releases/download/v2.2.23-b108/TheGoldenBeast-v2.2.23-b108.apk) (37,0 Mo) · [Dépôt](https://github.com/yousseftuto14/the-black-beast)
-
-### 🌐 Site personnel
-Portfolio et portail de téléchargements en **16 pages** : [yousseftuto14.github.io](https://yousseftuto14.github.io). Historique complet et feuille de route : [dépôt changelog](https://github.com/yousseftuto14/changelog).
-
-## ⬇️ Téléchargements & communauté
-
-- [Nettoyeur PC Réel 5.9.0 (.exe)](https://github.com/yousseftuto14/the-golden-clean/releases/download/v5.9.0/TheGoldenClean-Setup-5.9.0.exe)
-- [The Golden Clean 3.18.0 (.apk)](https://github.com/yousseftuto14/the-golden-clean-android/releases/download/v3.18.0/TheGoldenClean-Android-3.18.0.apk)
-- [The Golden Beast 2.2.23 (.apk)](https://github.com/yousseftuto14/the-black-beast/releases/download/v2.2.23-b108/TheGoldenBeast-v2.2.23-b108.apk)
-- [Historique des versions / Roadmap](https://github.com/yousseftuto14/changelog)
-- Rejoindre la communauté : [Discord](https://discord.gg/q7K6wq5s4) · [WhatsApp](https://wa.me/96171291856)
-
-## 📚 Bibliographie & ressources recommandées
-
-Références que je recommande et utilise comme guides, pas forcément toutes lues de A à Z :
-
-- *Clean Code* — Robert C. Martin
-- *The Pragmatic Programmer* — Andrew Hunt & David Thomas
-- *Design Patterns* — Gamma, Helm, Johnson & Vlissides
-- *Introduction to Algorithms* — Cormen, Leiserson, Rivest & Stein
-- *Computer Systems: A Programmer’s Perspective* — Bryant & O’Hallaron
-- [Documentation Flutter](https://docs.flutter.dev/) · [Documentation Python](https://docs.python.org/fr/3/) · [Documentation GitHub](https://docs.github.com/fr)
+- [Documentation Flutter](https://docs.flutter.dev/)
+- [Documentation Python](https://docs.python.org/fr/3/)
+- [GitHub Docs — Profil & README](https://docs.github.com/fr/account-and-profile/setting-up-and-managing-your-github-profile)
 
 ---
 
-*Profil maintenu par Youssef Tuto14 — dernière mise à jour globale : 28 novembre 2026.*
+📫 **Contact :** [yousseftuto14@gmail.com](mailto:yousseftuto14@gmail.com) · [GitHub @yousseftuto14](https://github.com/yousseftuto14)
