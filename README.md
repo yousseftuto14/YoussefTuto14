@@ -12,7 +12,7 @@
 | --- | --- | --- | --- |
 | 🖥️ **Nettoyeur PC Réel** | 5.9.0 | [`.exe`](https://github.com/yousseftuto14/nettoyeur-pc-reel/releases/download/v5.9.0/TheGoldenClean-Setup-5.9.0.exe) | [Logiciels PC](https://yousseftuto14.github.io/logiciels-pc.html) |
 | 📱 **The Golden Clean** | 3.18.0 | [`.apk`](https://github.com/yousseftuto14/the-golden-clean-android/releases/download/v3.18.0/TheGoldenClean-Android-3.18.0.apk) | [Applications Android](https://yousseftuto14.github.io/applications-android.html) |
-| 🐉 **The Golden Beast** | 2.3.4 (build 115) | [`.apk`](https://github.com/yousseftuto14/the-black-beast/releases/download/v2.3.4-b115/TheGoldenBeast-v2.3.4-b115.apk) | [Fiche](https://yousseftuto14.github.io/the-golden-beast.html) · [Versions](https://yousseftuto14.github.io/golden-beast-downloads.html) |
+| 🐉 **The Golden Beast** | 2.3.5 (build 116) | [`.apk`](https://github.com/yousseftuto14/the-black-beast/releases/download/v2.3.5-b116/TheGoldenBeast-v2.3.5-b116.apk) | [Fiche](https://yousseftuto14.github.io/the-golden-beast.html) · [Versions](https://yousseftuto14.github.io/golden-beast-downloads.html) |
 
 > **The Golden Beast** est une application Android **native et autonome** : aucun serveur externe, aucun message de maintenance. Les mises à jour sont vérifiées via GitHub Releases avec contrôle SHA-256. L'identité visuelle et l'interface sont conservées.
 
@@ -44,7 +44,7 @@
 
 - **[Nettoyeur PC Réel](https://github.com/yousseftuto14/nettoyeur-pc-reel)** — nettoyeur Windows sécurisé (ex-Youssef Tuto14), 33 modules, releases signées GPG.
 - **[The Golden Clean](https://github.com/yousseftuto14/the-golden-clean-android)** — nettoyeur Android Flutter/Dart, stable, empreinte GPG `DE5E0B8823480D26ED4573B877432C7527C78345`.
-- **[The Golden Beast](https://github.com/yousseftuto14/the-black-beast)** — application Clash Royale locale, decks intelligents et cartes embarquées. Version stable 2.3.4/115, distribuée en APK natif via GitHub Releases.
+- **[The Golden Beast](https://github.com/yousseftuto14/the-black-beast)** — application Clash Royale locale, decks intelligents et cartes embarquées. Version stable 2.3.5/116, distribuée en APK natif via GitHub Releases.
 
 ## 📚 Ressources
 
