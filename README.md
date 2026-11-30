@@ -16,6 +16,8 @@
 
 > **The Golden Beast** est une application Android **native et autonome** : aucun serveur externe, aucun message de maintenance. Les mises à jour sont vérifiées via GitHub Releases avec contrôle SHA-256. L'identité visuelle et l'interface sont conservées.
 
+> **Espace dédié The Golden Beast :** [https://yousseftuto14.github.io/the-golden-beast-site-v2/](https://yousseftuto14.github.io/the-golden-beast-site-v2/) — GitHub Pages séparé du site principal de présentation, généré depuis VERSIONS_CENTRALES.json.
+
 > **Regle capitale 258** : les suggestions professionnelles sont presentees via un formulaire interactif a selection multiple reellement cochable, jamais sous forme de cases Markdown non cliquables.
 
 💬 [Discord](https://discord.gg/q7K6wq5s4) · 🟢 [WhatsApp](https://wa.me/96171291856) · 📄 [CV détaillé](https://yousseftuto14.github.io/cv.html) · ❓ [FAQ](https://yousseftuto14.github.io/faq.html)
